@@ -1,4 +1,6 @@
 # VLESS-REALITY 17-Client Compatibility Matrix & Deep-Link Reference
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-breeznode-vless-reality-client-matrix-55fb159b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-breeznode-vless-reality-client-matrix-55fb159b)
+
 
 An engineer-maintained compatibility matrix, subscription deep-link URI scheme guide, and minimal config reference for **VLESS + XTLS-REALITY** (`xtls-rprx-vision`) across **17 clients** on iOS, Android, Windows, macOS, and Linux.
 
