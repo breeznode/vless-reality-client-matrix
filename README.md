@@ -159,8 +159,10 @@ We maintain a small set of free, zero-login browser tools and an open MCP server
 
 If you just want to verify a client configuration or keep a backup VLESS-REALITY route on hand without managing a server or recurring monthly subscription:
 
-- **Free Trial & Pay-As-You-Go Data Packs** (never-expiring GB packs, USDT-TRC20 accepted, instant subscription link):
+- **Free 2 GB / 7-Day Trial & Pay-As-You-Go Data Packs** (no credit card, instant 1-click import across all 17 clients; paid packs from 50 GB never expire, direct USDT-TRC20 checkout):
   [https://breeznode.com/trial.html](https://breeznode.com/trial.html?utm_source=github&utm_campaign=vless_matrix)
+- **Instant Zero-OTP Trial via Telegram Bot**:
+  [@UseBreezBot](https://t.me/UseBreezBot)
 - **Russian-Language Mirror**:
   [https://ru.breeznode.com/trial.html?lang=ru](https://ru.breeznode.com/trial.html?lang=ru&utm_source=github&utm_campaign=vless_matrix)
 
